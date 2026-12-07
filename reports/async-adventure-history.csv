@@ -1,0 +1,3 @@
+RecordId,DateTime,EventType,Location,EnemyName,QuestId,CoinsChange,DamageReceived,Outcome
+"1","06-12-2026 19:39","Exploration","Forest","","","-5.00","0","Exploration with penalty"
+"2","06-12-2026 19:39","Exploration","Cave","","","11.00","0","Successful exploration"
